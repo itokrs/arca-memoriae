@@ -297,6 +297,7 @@
       overflow-y: hidden;
       display: flex;
       align-items: center;
+      justify-content: center;
       padding: 10px 44px 28px;
       scroll-behavior: smooth;
       -webkit-overflow-scrolling: touch;
@@ -317,7 +318,7 @@
     /* サロン壁面キャンバス */
     .exhibition-wall {
       position: relative;
-      width: 1960px;
+      width: 780px;
       height: 100%;
       min-height: 520px;
       max-height: 760px;
@@ -341,15 +342,10 @@
       transform: translate(-50%, -50%);
     }
 
-    /* 8枚の額縁：ネームプレートが重ならない上下・左右バランス配置 */
-    .frame-slot:nth-child(1) { left: 175px;  top: 47%; } /* No.01 ノクティス（大） */
-    .frame-slot:nth-child(2) { left: 420px;  top: 21%; } /* No.02 依都（中・上段） */
-    .frame-slot:nth-child(3) { left: 475px;  top: 75%; } /* No.03 朔（小・依都の隣下段） */
-    .frame-slot:nth-child(4) { left: 710px;  top: 23%; } /* No.04（中・上段） */
-    .frame-slot:nth-child(5) { left: 895px;  top: 74%; } /* No.05（小・下段） */
-    .frame-slot:nth-child(6) { left: 1110px; top: 22%; } /* No.06（中・上段） */
-    .frame-slot:nth-child(7) { left: 1305px; top: 74%; } /* No.07（小・下段） */
-    .frame-slot:nth-child(8) { left: 1525px; top: 24%; } /* No.08（中・上段） */
+    /* 額縁配置（No.01 大 / No.02 中・上段 / No.03 小・下段） */
+    .frame-slot:nth-child(1) { left: 185px; top: 47%; }
+    .frame-slot:nth-child(2) { left: 455px; top: 22%; }
+    .frame-slot:nth-child(3) { left: 565px; top: 75%; }
 
     /* =========================================
        アンティーク額縁（大・中・小サイズ指定対応）
@@ -1094,23 +1090,19 @@
       }
 
       .horizontal-scroll-stage {
+        justify-content: flex-start;
         padding: 8px 24px 24px;
       }
 
       .exhibition-wall {
-        width: 1520px;
+        width: 610px;
         min-height: 460px;
         max-height: 620px;
       }
 
-      .frame-slot:nth-child(1) { left: 125px;  top: 47%; } /* No.01 ノクティス（大） */
-      .frame-slot:nth-child(2) { left: 310px;  top: 21%; } /* No.02 依都（中・上段） */
-      .frame-slot:nth-child(3) { left: 350px;  top: 75%; } /* No.03 朔（小・依都の隣下段） */
-      .frame-slot:nth-child(4) { left: 530px;  top: 24%; } /* No.04（中・上段） */
-      .frame-slot:nth-child(5) { left: 685px;  top: 73%; } /* No.05（小・下段） */
-      .frame-slot:nth-child(6) { left: 855px;  top: 22%; } /* No.06（中・上段） */
-      .frame-slot:nth-child(7) { left: 1015px; top: 74%; } /* No.07（小・下段） */
-      .frame-slot:nth-child(8) { left: 1195px; top: 24%; } /* No.08（中・上段） */
+      .frame-slot:nth-child(1) { left: 130px; top: 47%; }
+      .frame-slot:nth-child(2) { left: 335px; top: 21%; }
+      .frame-slot:nth-child(3) { left: 425px; top: 75%; }
 
       .antique-frame-card,
       .frame-slot:nth-child(n) .antique-frame-card.size-medium {
@@ -2096,121 +2088,6 @@
 本人は当たり前のように振る舞うが
 周囲からは少し心配されることもある。</div>
               </div>
-            `
-          }
-        ]
-      },
-      {
-        id: "no04",
-        number: "No.04",
-        recordLabel: "Record No. 04",
-        name: "黒瀬 怜音",
-        enName: "KUROSE REON",
-        frameSize: "medium",
-        isPngFrame: false,
-        frameImageCandidates: [],
-        standingImages: [[]],
-        pages: [
-          {
-            folio: "PAGE I / I",
-            caption: "",
-            html: `
-              <div class="char-title-extra-bold">No.04 黒瀬 怜音</div>
-              <div class="char-subtitle-thin">黒瀬家 / Archive Pending</div>
-              <div class="section-heading-medium">01.CHARACTER DETA</div>
-              <div class="intro-body-text">現在、記録書の編纂中です。</div>
-            `
-          }
-        ]
-      },
-      {
-        id: "no05",
-        number: "No.05",
-        recordLabel: "Record No. 05",
-        name: "Unrevealed Archive",
-        enName: "COMING SOON",
-        frameSize: "small",
-        isPngFrame: false,
-        frameImageCandidates: [],
-        standingImages: [[]],
-        pages: [
-          {
-            folio: "PAGE I / I",
-            caption: "",
-            html: `
-              <div class="char-title-extra-bold">No.05 ???</div>
-              <div class="char-subtitle-thin">Sealed Exhibit</div>
-              <div class="section-heading-medium">01.CHARACTER DETA</div>
-              <div class="intro-body-text">新たな展示品の搬入をお待ちください。</div>
-            `
-          }
-        ]
-      },
-      {
-        id: "no06",
-        number: "No.06",
-        recordLabel: "Record No. 06",
-        name: "Unrevealed Archive",
-        enName: "COMING SOON",
-        frameSize: "medium",
-        isPngFrame: false,
-        frameImageCandidates: [],
-        standingImages: [[]],
-        pages: [
-          {
-            folio: "PAGE I / I",
-            caption: "",
-            html: `
-              <div class="char-title-extra-bold">No.06 ???</div>
-              <div class="char-subtitle-thin">Sealed Exhibit</div>
-              <div class="section-heading-medium">01.CHARACTER DETA</div>
-              <div class="intro-body-text">新たな展示品の搬入をお待ちください。</div>
-            `
-          }
-        ]
-      },
-      {
-        id: "no07",
-        number: "No.07",
-        recordLabel: "Record No. 07",
-        name: "Unrevealed Archive",
-        enName: "COMING SOON",
-        frameSize: "small",
-        isPngFrame: false,
-        frameImageCandidates: [],
-        standingImages: [[]],
-        pages: [
-          {
-            folio: "PAGE I / I",
-            caption: "",
-            html: `
-              <div class="char-title-extra-bold">No.07 ???</div>
-              <div class="char-subtitle-thin">Sealed Exhibit</div>
-              <div class="section-heading-medium">01.CHARACTER DETA</div>
-              <div class="intro-body-text">新たな展示品の搬入をお待ちください。</div>
-            `
-          }
-        ]
-      },
-      {
-        id: "no08",
-        number: "No.08",
-        recordLabel: "Record No. 08",
-        name: "Unrevealed Archive",
-        enName: "COMING SOON",
-        frameSize: "medium",
-        isPngFrame: false,
-        frameImageCandidates: [],
-        standingImages: [[]],
-        pages: [
-          {
-            folio: "PAGE I / I",
-            caption: "",
-            html: `
-              <div class="char-title-extra-bold">No.08 ???</div>
-              <div class="char-subtitle-thin">Sealed Exhibit</div>
-              <div class="section-heading-medium">01.CHARACTER DETA</div>
-              <div class="intro-body-text">新たな展示品の搬入をお待ちください。</div>
             `
           }
         ]
